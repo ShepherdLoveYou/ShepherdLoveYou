@@ -31,6 +31,35 @@ An LLM investment-research assistant: Python **MCP server (14 tools)**, Exa Sear
 **🎓 [Re:0 — Derivatives From Zero](https://github.com/ShepherdLoveYou/re0-futures-options-and-derivatives)**
 A 14-chapter bilingual interactive course: from inflation to the Black-Scholes surface, crypto perpetuals, and crash simulation. Built in Jupyter.
 
+**🎙️ [podcast-agent](https://github.com/ShepherdLoveYou/podcast-agent)** — [live site ↗](https://shepherdloveyou.github.io/podcast-agent/)
+A production pipeline for the *思考者 ThINKer* podcast: NotebookLM-generated audio auto-published via GitHub Actions. **6 episodes**, **uv + Python 3.13**, an encrypted planning desk, and GitHub Pages deployment.
+
+**📚 [CS Knowledge Handbook](https://github.com/ShepherdLoveYou/cs-knowledge-handbook)**
+An illustrated **16-chapter** computer-science handbook (408 / signals / cryptography / ops). Self-contained HTML with **MCP-backed web research** for source gathering.
+
+**🏷️ [titleGenerator](https://github.com/ShepherdLoveYou/titleGenerator)** — [live site ↗](https://shepherdloveyou.github.io/titleGenerator/)
+A poster-title generator built as a **single HTML file** — open and use, no setup required.
+
+---
+
+### 🗄️ Legacy experiments
+
+Early coursework plus hands-on experiments in ROS / autonomous driving, hardware drivers, and automation scripts — kept as a record, no longer maintained.
+
+- [2_hours_coder](https://github.com/ShepherdLoveYou/2_hours_coder)
+- [ars_40X_valeo_radar_test](https://github.com/ShepherdLoveYou/ars_40X_valeo_radar_test)
+- [Bitcoin_Forecasting](https://github.com/ShepherdLoveYou/Bitcoin_Forecasting)
+- [Calgary_bunny](https://github.com/ShepherdLoveYou/Calgary_bunny)
+- [chaoxingsign](https://github.com/ShepherdLoveYou/chaoxingsign)
+- [FromLinearFunctionToNeuralNetwork](https://github.com/ShepherdLoveYou/FromLinearFunctionToNeuralNetwork)
+- [game_ai](https://github.com/ShepherdLoveYou/game_ai)
+- [mick_robot_graduate_thesis](https://github.com/ShepherdLoveYou/mick_robot_graduate_thesis)
+- [next-cms-ghost](https://github.com/ShepherdLoveYou/next-cms-ghost)
+- [RosTrack](https://github.com/ShepherdLoveYou/RosTrack)
+- [Ros_Track](https://github.com/ShepherdLoveYou/Ros_Track)
+- [ScientificComputingAndMachineLearning](https://github.com/ShepherdLoveYou/ScientificComputingAndMachineLearning)
+- [Shadowrocket](https://github.com/ShepherdLoveYou/Shadowrocket)
+
 ---
 
 ### 🛠️ What I work with
