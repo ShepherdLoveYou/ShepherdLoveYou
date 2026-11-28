@@ -2,10 +2,17 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShepherdLoveYou&show_icons=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="GitHub stats" width="48%" />
-<img src="https://github-profile-trophy.vercel.app/?username=ShepherdLoveYou&column=4&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="GitHub trophies" width="48%" />
-<img src="https://streak-stats.demolab.com/?user=ShepherdLoveYou&theme=github-dark&background=0D1117&foreground=C9D1D9&stroke=30363D&fire=58A6FF" alt="Contribution streak" width="48%" />
-<img src="https://github-contribution-grid-snake.vercel.app/snake?user=ShepherdLoveYou&theme=github-dark" alt="Contribution snake" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=ShepherdLoveYou&show_icons=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="GitHub stats" width="31%" />
+<img src="https://streak-stats.demolab.com/?user=ShepherdLoveYou&theme=github-dark&background=0D1117&foreground=C9D1D9&stroke=30363D&fire=58A6FF" alt="Contribution streak" width="31%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShepherdLoveYou&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="Top languages" width="31%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/ShepherdLoveYou?style=for-the-badge&logo=github&label=Followers&color=58A6FF" alt="Followers" />
+<img src="https://img.shields.io/github/repos/ShepherdLoveYou?style=for-the-badge&logo=github&label=Repos&color=3FB950" alt="Repos" />
+<img src="https://img.shields.io/github/stars/ShepherdLoveYou/cantopedia?style=for-the-badge&logo=github&label=cantopedia%20stars&color=A371F7" alt="cantopedia stars" />
 
 </div>
 
