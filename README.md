@@ -1,29 +1,35 @@
+<img src="https://raw.githubusercontent.com/ShepherdLoveYou/ShepherdLoveYou/main/assets/banner.svg" width="100%" alt="Mac banner">
+
 <div align="center">
 
-# Hi, I'm Shepherd 👋
+<img src="https://github-readme-stats.vercel.app/api?username=ShepherdLoveYou&show_icons=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="GitHub stats" width="48%" />
+<img src="https://github-profile-trophy.vercel.app/?username=ShepherdLoveYou&column=4&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="GitHub trophies" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=ShepherdLoveYou&theme=github-dark&background=0D1117&foreground=C9D1D9&stroke=30363D&fire=58A6FF" alt="Contribution streak" width="48%" />
+<img src="https://github-contribution-grid-snake.vercel.app/snake?user=ShepherdLoveYou&theme=github-dark" alt="Contribution snake" width="48%" />
+
+</div>
+
+## Hi, I'm Mac 👋
 
 **AI application developer · Calgary, Canada 🇨🇦**
 
 I design and ship LLM-powered tools end to end — from architecture to deployment.
-**Open to junior / AI application developer roles (Calgary & remote).**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20%2F%20MCP-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DFE?style=for-the-badge&logo=javascript&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52FF?style=for-the-badge&logo=astro&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-DA5B0B?style=for-the-badge&logo=jupyter&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-</div>
-
----
-
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
 **🍜 [Cantopedia (粵食典)](https://github.com/ShepherdLoveYou/cantopedia)** — [live site ↗](https://shepherdloveyou.github.io/cantopedia)
 A tri-lingual, citation-traceable codex of 66 Hong Kong dishes. Astro 5 + Python pipeline, 3-locale i18n, Pagefind search, full CI/CD. *(576 pages, deployed.)*
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ShepherdLoveYou&repo=cantopedia&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="cantopedia" width="45%" />
 
 **📈 [Crisis Investment Researcher](https://github.com/ShepherdLoveYou/crisis-investment-researcher)**
 An LLM investment-research assistant: Python **MCP server (14 tools)**, Exa Search API + Claude, 10+ valuation methods (DCF, Graham, DDM…), and a 4-tier data-credibility / anti-hallucination validation layer.
@@ -34,15 +40,16 @@ A 14-chapter bilingual interactive course: from inflation to the Black-Scholes s
 **🎙️ [podcast-agent](https://github.com/ShepherdLoveYou/podcast-agent)** — [live site ↗](https://shepherdloveyou.github.io/podcast-agent/)
 A production pipeline for the *思考者 ThINKer* podcast: NotebookLM-generated audio auto-published via GitHub Actions. **6 episodes**, **uv + Python 3.13**, an encrypted planning desk, and GitHub Pages deployment.
 
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ShepherdLoveYou&repo=podcast-agent&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="podcast-agent" width="45%" />
+
 **📚 [CS Knowledge Handbook](https://github.com/ShepherdLoveYou/cs-knowledge-handbook)**
 An illustrated **16-chapter** computer-science handbook (408 / signals / cryptography / ops). Self-contained HTML with **MCP-backed web research** for source gathering.
 
 **🏷️ [titleGenerator](https://github.com/ShepherdLoveYou/titleGenerator)** — [live site ↗](https://shepherdloveyou.github.io/titleGenerator/)
 A poster-title generator built as a **single HTML file** — open and use, no setup required.
 
----
-
-### 🗄️ Legacy experiments
+<details>
+<summary>🗄️ Legacy experiments (13)</summary>
 
 Early coursework plus hands-on experiments in ROS / autonomous driving, hardware drivers, and automation scripts — kept as a record, no longer maintained.
 
@@ -60,25 +67,25 @@ Early coursework plus hands-on experiments in ROS / autonomous driving, hardware
 - [ScientificComputingAndMachineLearning](https://github.com/ShepherdLoveYou/ScientificComputingAndMachineLearning)
 - [Shadowrocket](https://github.com/ShepherdLoveYou/Shadowrocket)
 
----
+</details>
 
-### 🛠️ What I work with
+## 🛠️ What I work with
 
 - **AI / Data:** LLM integration (Claude, MCP servers) · Exa API · Jupyter · ML basics
 - **Web:** Astro · Node.js · static-site i18n · GitHub Pages / Actions (CI/CD)
 - **Practices:** modular architecture · schema validation (pydantic / Zod) · AI-assisted development
 
----
+## 🌱 Currently
 
-### 🌱 Currently
-
-- Deepening data structures & algorithms for interviews
+- Deepening data structures & algorithms
 - Learning cloud deployment (Docker + a major cloud platform)
 - Building the next AI application project
 
-### 📫 Reach me
+## 📫 Reach me
 
-- 💬 Open to work — message me here on GitHub
+- 💬 Message me here on GitHub
 - 📍 Calgary, AB, Canada
 
-<div align="center"><sub>✝ Soli Deo gloria.</sub></div>
+<img src="https://raw.githubusercontent.com/ShepherdLoveYou/ShepherdLoveYou/main/assets/status-card.svg" width="100%" alt="status card">
+
+<div align="center"><sub>✝ Soli Deo Gloria.</sub></div>
