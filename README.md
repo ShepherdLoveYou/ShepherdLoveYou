@@ -53,8 +53,20 @@ A tri-lingual, citation-traceable codex of 66 Hong Kong dishes. Astro 5 + Python
 **📈 [Crisis Investment Researcher](https://github.com/ShepherdLoveYou/crisis-investment-researcher)**
 An LLM investment-research assistant: Python **MCP server (14 tools)**, Exa Search API + Claude, 10+ valuation methods (DCF, Graham, DDM…), and a 4-tier data-credibility / anti-hallucination validation layer.
 
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ShepherdLoveYou&repo=crisis-investment-researcher&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="crisis-investment-researcher" width="400" />
+
+</div>
+
 **🎓 [Re:0 — Derivatives From Zero](https://github.com/ShepherdLoveYou/re0-futures-options-and-derivatives)**
 A 14-chapter bilingual interactive course: from inflation to the Black-Scholes surface, crypto perpetuals, and crash simulation. Built in Jupyter.
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ShepherdLoveYou&repo=re0-futures-options-and-derivatives&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="re0-futures-options-and-derivatives" width="400" />
+
+</div>
 
 **🎙️ [podcast-agent](https://github.com/ShepherdLoveYou/podcast-agent)** — [live site ↗](https://shepherdloveyou.github.io/podcast-agent/)
 A production pipeline for the *思考者 ThINKer* podcast: NotebookLM-generated audio auto-published via GitHub Actions. **6 episodes**, **uv + Python 3.13**, an encrypted planning desk, and GitHub Pages deployment.
@@ -68,8 +80,20 @@ A production pipeline for the *思考者 ThINKer* podcast: NotebookLM-generated 
 **📚 [CS Knowledge Handbook](https://github.com/ShepherdLoveYou/cs-knowledge-handbook)**
 An illustrated **16-chapter** computer-science handbook (408 / signals / cryptography / ops). Self-contained HTML with **MCP-backed web research** for source gathering.
 
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ShepherdLoveYou&repo=cs-knowledge-handbook&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="cs-knowledge-handbook" width="400" />
+
+</div>
+
 **🏷️ [titleGenerator](https://github.com/ShepherdLoveYou/titleGenerator)** — [live site ↗](https://shepherdloveyou.github.io/titleGenerator/)
 A poster-title generator built as a **single HTML file** — open and use, no setup required.
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ShepherdLoveYou&repo=titleGenerator&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="titleGenerator" width="400" />
+
+</div>
 
 <details>
 <summary>🗄️ Legacy experiments (13)</summary>
