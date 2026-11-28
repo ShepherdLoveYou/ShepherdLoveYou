@@ -24,7 +24,7 @@ BANNER_PATH: Path = ASSETS_DIR / "banner.svg"
 STATUS_CARD_PATH: Path = ASSETS_DIR / "status-card.svg"
 
 DEFAULT_STATUS_TEXT: str = "Building AI agents & MCP tools"
-DEFAULT_LAST_PUSH_REPO: str = "ShepherdLoveYou"
+DEFAULT_LAST_PUSH_REPO: str = "cantopedia"
 
 # Fixed contribution-grid shades: deterministic across runs and machines.
 GRID_SHADES: tuple[str, ...] = (
