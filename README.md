@@ -6,7 +6,7 @@ I design and ship LLM-powered tools end to end — from architecture to deployme
 
 <div align="left">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShepherdLoveYou&show_icons=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="GitHub stats" width="460" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShepherdLoveYou&theme=github_dark" alt="GitHub stats" width="460" />
 
 </div>
 
@@ -18,7 +18,7 @@ I design and ship LLM-powered tools end to end — from architecture to deployme
 
 <div align="left">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShepherdLoveYou&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=3FB950&border_color=30363D" alt="Top languages" width="460" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShepherdLoveYou&theme=github_dark" alt="Top languages" width="460" />
 
 </div>
 
@@ -31,6 +31,10 @@ I design and ship LLM-powered tools end to end — from architecture to deployme
 </div>
 
 ## 🚀 Featured Projects
+
+**📡 [BTC Cycle Radar](https://github.com/ShepherdLoveYou/btc-cycle-radar)** — [live site ↗](https://shepherdloveyou.github.io/btc-cycle-radar)
+
+A self-hostable Bitcoin on-chain cycle radar: 10 indicators (MVRV Z, Puell, SOPR, STH/LTH-RP, NUPL, AHR999, Mayer, 200W MA…) aggregated into an explainable five-phase regime call. FastAPI + DuckDB + Lightweight Charts, every indicator vote traceable. *(self-hostable, zero-config, AGPL-3.0.)*
 
 **🍜 [Cantopedia (粵食典)](https://github.com/ShepherdLoveYou/cantopedia)** — [live site ↗](https://shepherdloveyou.github.io/cantopedia)
 
