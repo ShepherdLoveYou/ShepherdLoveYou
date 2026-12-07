@@ -6,7 +6,10 @@
 
 <a id="中文"></a><a id="zh"></a>
 
-# 在「零」与「一」中感受造物秩序<br>在数据与代码中践行文化使命
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/headline-zh-dark.svg">
+  <img src="assets/headline-zh-light.svg" alt="在「零」与「一」中感受造物秩序，在数据与代码中践行文化使命" width="880">
+</picture>
 
 > 神造万物，各按其时成为美好，又将永生安置在世人心里。<br>—— 传道书 3:11
 >
@@ -29,7 +32,10 @@
 <details id="english">
 <summary>English</summary>
 
-# In zero and one, I trace the order of creation.<br>In data and code, I practice the cultural mandate.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/headline-en-dark.svg">
+  <img src="assets/headline-en-light.svg" alt="In zero and one, I trace the order of creation. In data and code, I practice the cultural mandate." width="880">
+</picture>
 
 > “He has put eternity into man's heart.”<br>— Ecclesiastes 3:11
 
