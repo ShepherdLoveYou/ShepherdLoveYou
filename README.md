@@ -36,6 +36,14 @@ I design and ship LLM-powered tools end to end — from architecture to deployme
 
 A self-hostable Bitcoin on-chain cycle radar: 10 indicators (MVRV Z, Puell, SOPR, STH/LTH-RP, NUPL, AHR999, Mayer, 200W MA…) aggregated into an explainable five-phase regime call. FastAPI + DuckDB + Lightweight Charts, every indicator vote traceable. *(self-hostable, zero-config, AGPL-3.0.)*
 
+**📊 [contribution-timing](https://github.com/ShepherdLoveYou/contribution-timing)** — [paper PDF ↗](https://github.com/ShepherdLoveYou/contribution-timing/releases/download/v0.2.0/contribution-timing-v0.2.0.pdf)
+
+One signal, two funding conventions, opposite conclusions: a reproducible decomposition of why contribution-timing studies disagree. 54 series, and every number in the paper resolved from a committed CSV. *(open-access working paper, 144 passing tests.)*
+
+**🧙 [Purrfessor · 喵教授](https://github.com/ShepherdLoveYou/purrfessor)** — [live example ↗](https://shepherdloveyou.github.io/wendy/)
+
+Your Canvas, one encrypted page a day, with a self-improving AI agent. Password-protected static site on GitHub Actions + Pages, bilingual docs, PydanticAI. *(free to host — [Wendy's dashboard](https://shepherdloveyou.github.io/wendy/) is a live instance.)*
+
 **🍜 [Cantopedia (粵食典)](https://github.com/ShepherdLoveYou/cantopedia)** — [live site ↗](https://shepherdloveyou.github.io/cantopedia)
 
 A tri-lingual, citation-traceable codex of 66 Hong Kong dishes. Astro 5 + Python pipeline, 3-locale i18n, Pagefind search, full CI/CD. *(576 pages, deployed.)*
