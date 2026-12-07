@@ -17,7 +17,7 @@
 <table>
 <tr><td width="48"><sub>01</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/btc-cycle-radar">BTC Cycle Radar</a></b> — 十个链上指标，一个可解释的结论</td><td align="right"><sub><a href="https://shepherdloveyou.github.io/btc-cycle-radar/">live</a></sub></td></tr>
 <tr><td width="48"><sub>02</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/cantopedia">Cantopedia 粵食典</a></b> — 66 道港味，三种语言，逐条溯源</td><td align="right"><sub><a href="https://shepherdloveyou.github.io/cantopedia">live</a></sub></td></tr>
-<tr><td width="48"><sub>03</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/crisis-investment-researcher">Crisis Investment Researcher</a></b> — 14 个 MCP 工具，10+ 估值方法，四层校验</td><td align="right"><sub>code</sub></td></tr>
+<tr><td width="48"><sub>03</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/crisis-investment-researcher">Crisis Investment Researcher</a></b> — 14 个工具，10+ 估值法，四层校验</td><td align="right"><sub>code</sub></td></tr>
 </table>
 
 <hr>
@@ -37,8 +37,8 @@
 
 <table>
 <tr><td width="48"><sub>01</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/btc-cycle-radar">BTC Cycle Radar</a></b> — ten on-chain indicators, one explainable verdict</td><td align="right"><sub><a href="https://shepherdloveyou.github.io/btc-cycle-radar/">live</a></sub></td></tr>
-<tr><td width="48"><sub>02</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/cantopedia">Cantopedia 粵食典</a></b> — 66 Hong Kong dishes, three languages, every claim sourced</td><td align="right"><sub><a href="https://shepherdloveyou.github.io/cantopedia">live</a></sub></td></tr>
-<tr><td width="48"><sub>03</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/crisis-investment-researcher">Crisis Investment Researcher</a></b> — 14 MCP tools, 10+ valuation methods, four-tier checks</td><td align="right"><sub>code</sub></td></tr>
+<tr><td width="48"><sub>02</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/cantopedia">Cantopedia 粵食典</a></b> — 66 Hong Kong dishes, 3 languages, all sourced</td><td align="right"><sub><a href="https://shepherdloveyou.github.io/cantopedia">live</a></sub></td></tr>
+<tr><td width="48"><sub>03</sub></td><td><b><a href="https://github.com/ShepherdLoveYou/crisis-investment-researcher">Crisis Investment Researcher</a></b> — 14 tools, 10+ methods, 4-tier checks</td><td align="right"><sub>code</sub></td></tr>
 </table>
 
 <hr>
