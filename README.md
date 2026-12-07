@@ -6,7 +6,7 @@ I design and ship LLM-powered tools end to end — from architecture to deployme
 
 <div align="left">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShepherdLoveYou&theme=github_dark" alt="GitHub stats" width="460" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShepherdLoveYou&theme=github_dark" alt="GitHub stats" width="700" />
 
 </div>
 
@@ -18,7 +18,7 @@ I design and ship LLM-powered tools end to end — from architecture to deployme
 
 <div align="left">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShepherdLoveYou&theme=github_dark" alt="Top languages" width="460" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShepherdLoveYou&theme=github_dark" alt="Top languages" width="340" />
 
 </div>
 
