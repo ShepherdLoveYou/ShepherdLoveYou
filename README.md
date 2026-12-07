@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/ShepherdLoveYou/ShepherdLoveYou/main/assets/banner.svg" width="100%" alt="Mac banner">
 
-**AI application developer · Calgary, Canada 🇨🇦**
+**Researcher · AI application developer · Calgary, Canada 🇨🇦**
 
 I design and ship LLM-powered tools end to end — from architecture to deployment.
 

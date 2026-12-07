@@ -77,7 +77,7 @@ def _contribution_grid() -> str:
 def build_banner() -> str:
     """Return the complete banner SVG document."""
     title: str = _escape("Hi, I'm Mac")
-    subtitle: str = _escape("AI Application Developer · Calgary, Canada")
+    subtitle: str = _escape("Researcher · AI Application Developer · Calgary, Canada")
     tagline: str = _escape("Designing & shipping LLM-powered tools")
     grid: str = _contribution_grid()
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="{_escape(title, quote=True)}">

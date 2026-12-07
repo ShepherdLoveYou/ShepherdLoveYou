@@ -44,7 +44,7 @@
   <rect x="124" y="216" width="12" height="12" rx="2" fill="#39D353" opacity="0.9"/>
   <rect x="140" y="216" width="12" height="12" rx="2" fill="#26A641" opacity="0.9"/>
   <text x="180" y="92" font-family="Segoe UI, -apple-system, sans-serif" font-size="48" font-weight="700" fill="url(#titleFade)">Hi, I'm Mac</text>
-  <text x="182" y="134" font-family="Segoe UI, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#C9D1D9">AI Application Developer · Calgary, Canada</text>
+  <text x="182" y="134" font-family="Segoe UI, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#C9D1D9">Researcher · AI Application Developer · Calgary, Canada</text>
   <text x="182" y="172" font-family="Segoe UI, -apple-system, sans-serif" font-size="18" fill="#8B949E">Designing &amp; shipping LLM-powered tools</text>
   <rect x="0" y="236" width="1200" height="4" fill="url(#accent)"/>
 </svg>
