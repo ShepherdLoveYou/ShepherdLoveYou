@@ -125,6 +125,8 @@ class Face:
 def _pin_weight(source: Path) -> TTFont:
     """Load a variable font and pin the weight axis to ``WEIGHT_AXIS``."""
     font = TTFont(str(source))
+    # Keep the upstream timestamps so repeated builds are byte-identical.
+    font.recalcTimestamp = False
     if "fvar" in font:
         instantiateVariableFont(font, {"wght": WEIGHT_AXIS}, inplace=True, updateFontNames=True)
     return font
@@ -147,6 +149,7 @@ def _subset_to_woff2(font: TTFont, text: str, family: str) -> Face:
     subsetter.subset(font)
 
     buffer = io.BytesIO()
+    font.recalcTimestamp = False
     font.flavor = "woff2"
     font.save(buffer)
     payload: str = base64.b64encode(buffer.getvalue()).decode("ascii")
@@ -212,7 +215,8 @@ def _xml_escape(value: str) -> str:
 
 
 def _write(path: Path, content: str) -> None:
-    path.write_text(content, encoding="utf-8")
+    # Explicit LF keeps the committed bytes identical on Windows and POSIX.
+    path.write_text(content, encoding="utf-8", newline="\n")
     print(f"Wrote {path.relative_to(REPO_ROOT)} ({path.stat().st_size / 1024:.1f} KB)")
 
 
